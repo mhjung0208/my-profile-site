@@ -1,0 +1,156 @@
+/* 내비게이션 링크 */
+.nav-link {
+  color: #94a3b8;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.nav-link:hover {
+  color: #fff;
+}
+
+.mobile-nav-link {
+  color: #cbd5e1;
+  font-size: 1.125rem;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.mobile-nav-link:hover {
+  color: #fff;
+}
+
+/* 내비게이션 스크롤 시 배경 */
+.navbar-scrolled {
+  background: rgba(11, 14, 26, 0.85);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(26, 29, 58, 0.6);
+}
+
+/* 섹션 제목 (다크 섹션용) */
+.section-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 3rem;
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .section-title {
+    font-size: 2.25rem;
+  }
+}
+
+/* 밝은 배경 기술 스택 카드 */
+.skill-card-light {
+  padding: 1.5rem;
+  border-radius: 0.75rem;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  transition: all 0.3s;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.skill-card-light:hover {
+  border-color: rgba(232, 54, 78, 0.3);
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(232, 54, 78, 0.08);
+}
+
+/* 밝은 배경 프로젝트 카드 */
+.project-card-light {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+  overflow: hidden;
+  transition: all 0.3s;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.project-card-light:hover {
+  border-color: rgba(232, 54, 78, 0.3);
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(232, 54, 78, 0.08);
+}
+
+/* 밝은 배경 태그 */
+.tag-light {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  background: rgba(232, 54, 78, 0.06);
+  color: #e8364e;
+  border-radius: 9999px;
+  border: 1px solid rgba(232, 54, 78, 0.15);
+}
+
+/* 페이드인 애니메이션 */
+.fade-in {
+  animation: fadeInUp 0.6s ease-out forwards;
+  opacity: 0;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 스크롤 페이드 */
+.scroll-fade {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.scroll-fade.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* 떠다니는 장식 요소 */
+.float-element {
+  animation: float 4s ease-in-out infinite;
+}
+
+.float-element-delay {
+  animation: float 4s ease-in-out infinite;
+  animation-delay: 2s;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+/* 스크롤바 커스텀 */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0b0e1a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1a1d3a;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #24275a;
+}
+
+/* 선택 영역 색상 */
+::selection {
+  background: rgba(232, 54, 78, 0.3);
+  color: #fff;
+}
